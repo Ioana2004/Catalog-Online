@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatalogNoteUniversitar", "CatalogNoteUniversitar\CatalogNoteUniversitar.csproj", "{A31C36FF-0121-49BB-A40E-30E5CA8FDC83}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A31C36FF-0121-49BB-A40E-30E5CA8FDC83}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A31C36FF-0121-49BB-A40E-30E5CA8FDC83}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A31C36FF-0121-49BB-A40E-30E5CA8FDC83}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A31C36FF-0121-49BB-A40E-30E5CA8FDC83}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A175AA19-C3A2-4985-8C02-D3D480D84825}
+	EndGlobalSection
+EndGlobal
